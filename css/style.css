@@ -1,0 +1,204 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+@font-face {
+    font-family: "Organetto UltraCnd";
+    src: url("https://db.onlinewebfonts.com/t/a399f166f2053c977ab89c249f438c24.woff2") format("woff2"),
+         url("https://db.onlinewebfonts.com/t/a399f166f2053c977ab89c249f438c24.woff") format("woff");
+  }
+  
+  .site-header .logo h1 {
+    font-family: "Organetto UltraCnd", sans-serif;
+    font-size: 2.5rem; 
+    font-weight: normal;
+  }
+  
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f2f9ff;
+    color: #000;
+    line-height: 1.6;
+}
+
+.site-header {
+    display: flex;             
+    justify-content: space-between; 
+    align-items: center;
+    background-color: #0099cc;     
+    padding: 15px 40px;          
+    color: white;
+  }
+  
+  .site-header .logo h1 {
+    font-size: 2.2rem;
+    font-family: 'Georgia', serif;  
+    font-weight: bold;              
+    color: white;                
+  }
+  
+  
+  .main-nav ul {
+    list-style: none;      
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 20px;           
+  }
+  
+  .main-nav a {
+    text-decoration: none; 
+    color: white;
+    font-weight: bold;
+    transition: color 0.3s ease;
+  }
+  
+  .main-nav a:hover {
+    color: #ffcc00;        
+  }
+  
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    margin: 0.5rem;
+}
+
+nav a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 0.5rem 1.2rem;
+    transition: transform 0.25s ease, color 0.25s ease;
+}
+
+img {
+    display: block;       
+    margin-left: auto;     
+    margin-right: auto;     
+    max-width: 100%;       
+    height: auto;        
+  }  
+  
+
+nav a:hover,
+nav a:focus {
+    color: #ffcc00;
+    transform: scale(1.15);
+    outline: none;
+}
+
+/* Main */
+main {
+    padding: 2rem 5%;
+    margin-top: 7rem;
+}
+
+.tarjeta {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 10px;
+    margin-bottom: 40px;
+    scroll-margin-top: 9rem;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Imágenes Biografía */
+.imagen-biografia {
+    display: block;
+    margin: 1rem auto;
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+    overflow: hidden;
+}
+
+.imagen-biografia:hover,
+.imagen-biografia:focus {
+    transform: scale(1.05);
+    outline: none;
+}
+
+/* Galería */
+.galeria-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    justify-items: center;
+}
+
+.imagen-galeria {
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    border-radius: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+    overflow: hidden;
+}
+
+.imagen-galeria:hover,
+.imagen-galeria:focus {
+    transform: scale(1.08);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+    outline: none;
+}
+
+/* Footer */
+footer {
+    background-color: #0099cc;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+footer small {
+    font-size: 1rem;
+}
+
+/* Botón Instagram */
+.btn-instagram {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(circle at 30% 30%, #feda75, #d62976, #962fbf, #4f5bd5);
+    color: white;
+    padding: 0.8rem;
+    font-size: 1.8rem;
+    text-decoration: none;
+    border-radius: 50%;
+    transition: transform 0.2s ease;
+}
+
+.btn-instagram:hover,
+.btn-instagram:focus {
+    transform: scale(1.2);
+    outline: none;
+}
+
+
+@media (max-width: 600px) {
+    main {
+        padding: 1rem 3%;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    nav a {
+        padding: 0.5rem 1rem;
+    }
+}
